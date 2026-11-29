@@ -24,7 +24,7 @@ class LostReasonSheet {
       backgroundColor: Colors.transparent,
       builder: (ctx) {
         final isDark = Theme.of(ctx).brightness == Brightness.dark;
-        final sheetBg = isDark ? const Color(0xFF131A29) : Colors.white;
+        final sheetBg = isDark ? const Color(0xFF13151F) : Colors.white;
 
         return StatefulBuilder(
           builder: (context, setSheetState) {
@@ -130,7 +130,7 @@ class LostReasonSheet {
                             decoration: BoxDecoration(
                               color: isSelected
                                   ? const Color(0xFFEF4444)
-                                  : (isDark ? const Color(0xFF1E283D) : const Color(0xFFF1F5F9)),
+                                  : (isDark ? const Color(0xFF1A1D2B) : const Color(0xFFF1F5F9)),
                               borderRadius: BorderRadius.circular(8),
                             ),
                             child: Text(
@@ -153,7 +153,7 @@ class LostReasonSheet {
                     // Or Custom Reason text field (NO borders)
                     Container(
                       decoration: BoxDecoration(
-                        color: isDark ? const Color(0xFF1E283D) : const Color(0xFFF1F5F9),
+                        color: isDark ? const Color(0xFF1A1D2B) : const Color(0xFFF1F5F9),
                         borderRadius: BorderRadius.circular(12),
                       ),
                       padding: const EdgeInsets.symmetric(horizontal: 14),

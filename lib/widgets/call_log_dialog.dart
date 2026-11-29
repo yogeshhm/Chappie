@@ -132,7 +132,7 @@ class _CallLogDialogState extends State<CallLogDialog> {
         bottom: MediaQuery.of(context).viewInsets.bottom + 24,
       ),
       decoration: BoxDecoration(
-        color: isDark ? const Color(0xFF0F172A) : Colors.white,
+        color: isDark ? const Color(0xFF13151F) : Colors.white,
         borderRadius: const BorderRadius.vertical(top: Radius.circular(24)),
       ),
       child: SingleChildScrollView(
@@ -219,7 +219,7 @@ class _CallLogDialogState extends State<CallLogDialog> {
                   label: Text(item['label'] as String),
                   selected: isSelected,
                   selectedColor: itemColor,
-                  backgroundColor: isDark ? const Color(0xFF1E293B) : const Color(0xFFF1F5F9),
+                  backgroundColor: isDark ? const Color(0xFF1A1D2B) : const Color(0xFFF1F5F9),
                   side: BorderSide.none,
                   labelStyle: TextStyle(
                     color: isSelected ? Colors.white : (isDark ? Colors.white70 : Colors.black87),
@@ -270,7 +270,7 @@ class _CallLogDialogState extends State<CallLogDialog> {
                       decoration: BoxDecoration(
                         color: isSel
                             ? const Color(0xFFEF4444)
-                            : (isDark ? const Color(0xFF1E293B) : const Color(0xFFF1F5F9)),
+                            : (isDark ? const Color(0xFF1A1D2B) : const Color(0xFFF1F5F9)),
                         borderRadius: BorderRadius.circular(8),
                       ),
                       child: Text(
@@ -293,7 +293,7 @@ class _CallLogDialogState extends State<CallLogDialog> {
                 decoration: InputDecoration(
                   hintText: 'Or enter custom reason for losing lead...',
                   filled: true,
-                  fillColor: isDark ? const Color(0xFF1E293B) : const Color(0xFFF1F5F9),
+                  fillColor: isDark ? const Color(0xFF1A1D2B) : const Color(0xFFF1F5F9),
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(12),
                     borderSide: BorderSide.none,
@@ -324,7 +324,7 @@ class _CallLogDialogState extends State<CallLogDialog> {
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 14),
               decoration: BoxDecoration(
-                color: isDark ? const Color(0xFF1E293B) : const Color(0xFFF1F5F9),
+                color: isDark ? const Color(0xFF1A1D2B) : const Color(0xFFF1F5F9),
                 borderRadius: BorderRadius.circular(12),
               ),
               child: DropdownButtonHideUnderline(
@@ -366,7 +366,7 @@ class _CallLogDialogState extends State<CallLogDialog> {
                         child: Container(
                           padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
                           decoration: BoxDecoration(
-                            color: isDark ? const Color(0xFF1E293B) : const Color(0xFFF1F5F9),
+                            color: isDark ? const Color(0xFF1A1D2B) : const Color(0xFFF1F5F9),
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Row(
@@ -426,7 +426,7 @@ class _CallLogDialogState extends State<CallLogDialog> {
               decoration: InputDecoration(
                 hintText: 'e.g. Spoke with owner, interested in mobile app for order tracking. Budget ~₹40k. Send demo proposal.',
                 filled: true,
-                fillColor: isDark ? const Color(0xFF1E293B) : const Color(0xFFF1F5F9),
+                fillColor: isDark ? const Color(0xFF1A1D2B) : const Color(0xFFF1F5F9),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),
                   borderSide: BorderSide.none,

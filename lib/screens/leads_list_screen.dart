@@ -151,7 +151,7 @@ class _LeadsListScreenState extends State<LeadsListScreen> {
         decoration: BoxDecoration(
           color: isSelected
               ? effectiveColor
-              : (isDark ? const Color(0xFF1A2234) : const Color(0xFFF1F5F9)),
+              : (isDark ? const Color(0xFF13151F) : const Color(0xFFF1F5F9)),
           borderRadius: BorderRadius.circular(10),
         ),
         child: Row(
@@ -213,13 +213,13 @@ class _LeadsListScreenState extends State<LeadsListScreen> {
             padding: const EdgeInsets.fromLTRB(16, 6, 16, 10),
             child: Container(
               decoration: BoxDecoration(
-                color: isDark ? const Color(0xFF131B2E) : Colors.white,
+                color: isDark ? const Color(0xFF13151F) : Colors.white,
                 borderRadius: BorderRadius.circular(14),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withValues(alpha: isDark ? 0.25 : 0.04),
-                    blurRadius: 12,
-                    offset: const Offset(0, 3),
+                    color: Colors.black.withValues(alpha: isDark ? 0.22 : 0.03),
+                    blurRadius: 10,
+                    offset: const Offset(0, 2),
                   ),
                 ],
               ),

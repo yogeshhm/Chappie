@@ -6,9 +6,9 @@ import '../models/pitch_template_model.dart';
 import '../data/initial_leads.dart';
 
 class StorageService {
-  static const String _keyLeads = 'falcon_leads_v1';
-  static const String _keyLogs = 'falcon_call_logs_v1';
-  static const String _keyTemplates = 'falcon_templates_v1';
+  static const String _keyLeads = 'cadence_leads_v2';
+  static const String _keyLogs = 'cadence_call_logs_v2';
+  static const String _keyTemplates = 'cadence_templates_v2';
   static const String _keySupabaseUrl = 'falcon_supabase_url';
   static const String _keySupabaseAnonKey = 'falcon_supabase_anon_key';
 

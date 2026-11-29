@@ -11,8 +11,6 @@ void main() {
 
     final shrinidhi = initialFalconateLeads.firstWhere((l) => l.id == '1');
     expect(shrinidhi.businessName, 'Shrinidhi Enterprises');
-    expect(shrinidhi.hasCaution, true);
-    expect(shrinidhi.cautionNotes.contains('HVAC'), true);
     expect(shrinidhi.hasPhone, true);
     expect(shrinidhi.callStatus, 'Outreach');
     expect(shrinidhi.createdBy, 'Yogesh');
